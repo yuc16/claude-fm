@@ -1,5 +1,5 @@
 {
-  "next_episode": 641,
+  "next_episode": 649,
   "articles": {
     "https://www.anthropic.com/engineering/building-effective-agents": {
       "stages": {
@@ -10061,9 +10061,129 @@
       "slug": "2026-11-18-Anthropic prices initial public offering",
       "title": "Anthropic prices initial public offering",
       "published": "2026-11-18"
+    },
+    "https://www.anthropic.com/research/migrating-api-to-rust": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-11-25-Migrating our Messages API to Rust",
+      "title": "Migrating our Messages API to Rust",
+      "published": "2026-11-25",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1514.4,
+      "episode": 641
+    },
+    "https://www.anthropic.com/research/working-with-ai": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-11-23-Working with AI",
+      "title": "Working with AI",
+      "published": "2026-11-23",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1413.2,
+      "episode": 642
+    },
+    "https://claude.com/resources/articles/install-as-app": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-11-24-Turn artifacts into Mac and Windows apps",
+      "title": "Turn artifacts into Mac and Windows apps",
+      "published": "2026-11-24",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1372.5,
+      "episode": 643
+    },
+    "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-11-24-MCP servers can now ship skills, run tasks, and more with Claude",
+      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "published": "2026-11-24",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1519.9,
+      "episode": 644
+    },
+    "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-11-23-KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "published": "2026-11-23",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1391.3,
+      "episode": 645
+    },
+    "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-11-23-Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "published": "2026-11-23",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1409.4,
+      "episode": 646
+    },
+    "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-11-23-The enterprise guide to securing coding agents",
+      "title": "The enterprise guide to securing coding agents",
+      "published": "2026-11-23",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1483.5,
+      "episode": 647
+    },
+    "https://claude.com/resources/articles/introducing-claude-ship": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-11-23-Introducing Claude Ship",
+      "title": "Introducing Claude Ship",
+      "published": "2026-11-23",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1437.9,
+      "episode": 648
     }
   },
-  "voice_rotation": 548,
+  "voice_rotation": 556,
   "digests": {
     "2026-06-07": {
       "slug": "2026-06-07-Anthropic一周快讯",

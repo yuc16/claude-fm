@@ -1,6 +1,6 @@
 # Claude FM 全集目录
 
-共 **640 集**，按来源分组、组内按发表时间排列。点击**标题**读中文解读，点击**英文原文**读原帖。
+共 **648 集**，按来源分组、组内按发表时间排列。点击**标题**读中文解读，点击**英文原文**读原帖。
 想按时间线收听，请到 [小宇宙](https://www.xiaoyuzhoufm.com/podcast/6a37f2bcdd580cf9cf4bf121)。
 
 ## 🛠️ Engineering（26）
@@ -32,7 +32,7 @@
 - `EP420` · 2026-05-28 · [Claude Code 高效使用指南：从上下文管理到自动化编程工作流的完整实践](content/anthropic/engineering/scripts/2026-05-28-Best%20practices%20for%20Claude%20Code%20-%20Claude%20Code%20Docs.md) · [英文原文](content/anthropic/engineering/articles/2026-05-28-Best%20practices%20for%20Claude%20Code%20-%20Claude%20Code%20Docs.md)
 - `EP571` · 2026-10-13 · [当智能体撑爆代码仓库，版本控制该如何重建](content/anthropic/engineering/scripts/2026-10-13-Redesigning%20source%20control%20at%20Anthropic.md) · [英文原文](content/anthropic/engineering/articles/2026-10-13-Redesigning%20source%20control%20at%20Anthropic.md)
 
-## 🔬 Research（187）
+## 🔬 Research（189）
 
 - `EP2` · 2021-12-01 · [对齐实验室：Anthropic 如何用一个通用助手，奠定 Claude 的价值观基础](content/anthropic/research/scripts/2021-12-01-A%20General%20Language%20Assistant%20as%20a%20Laboratory%20for%20Alignment.md) · [英文原文](content/anthropic/research/articles/2021-12-01-A%20General%20Language%20Assistant%20as%20a%20Laboratory%20for%20Alignment.md)
 - `EP3` · 2021-12-22 · [从黑盒到电路图：Anthropic 如何用数学框架读懂 Transformer 的内部算法](content/anthropic/research/scripts/2021-12-22-A%20Mathematical%20Framework%20for%20Transformer%20Circuits.md) · [英文原文](content/anthropic/research/articles/2021-12-22-A%20Mathematical%20Framework%20for%20Transformer%20Circuits.md)
@@ -221,8 +221,10 @@
 - `EP617` · 2026-11-13 · [安全评测怎么才可信：从漂亮分数到真实风险](content/anthropic/research/scripts/2026-11-13-Building%20strong%20safety%20evaluations.md) · [英文原文](content/anthropic/research/articles/2026-11-13-Building%20strong%20safety%20evaluations.md)
 - `EP636` · 2026-11-16 · [漏洞披露从九十天缩到三十天：AI 正在改写安全规则](content/anthropic/research/scripts/2026-11-16-Updating%20our%20coordinated%20vulnerability%20disclosure%20policy%20timelines.md) · [英文原文](content/anthropic/research/articles/2026-11-16-Updating%20our%20coordinated%20vulnerability%20disclosure%20policy%20timelines.md)
 - `EP635` · 2026-11-17 · [Claude Fable 5.2 连解两个黑洞物理开放问题](content/anthropic/research/scripts/2026-11-17-Claude%20Fable%205.2%20solves%20two%20open%20problems%20in%20the%20physics%20of%20black%20holes.md) · [英文原文](content/anthropic/research/articles/2026-11-17-Claude%20Fable%205.2%20solves%20two%20open%20problems%20in%20the%20physics%20of%20black%20holes.md)
+- `EP642` · 2026-11-23 · [当写代码不再最慢，企业该怎样重新组织工作](content/anthropic/research/scripts/2026-11-23-Working%20with%20AI.md) · [英文原文](content/anthropic/research/articles/2026-11-23-Working%20with%20AI.md)
+- `EP641` · 2026-11-25 · [从派森到 Rust，怎样让线上系统验证自己的重写](content/anthropic/research/scripts/2026-11-25-Migrating%20our%20Messages%20API%20to%20Rust.md) · [英文原文](content/anthropic/research/articles/2026-11-25-Migrating%20our%20Messages%20API%20to%20Rust.md)
 
-## 📝 Blog（293）
+## 📝 Blog（299）
 
 - `EP40` · 2023-08-23 · [Claude二登陆亚马逊云科技Bedrock，企业级AI落地启示](content/claude/blog/scripts/2023-08-23-Claude%202%20on%20Amazon%20Bedrock.md) · [英文原文](content/claude/blog/articles/2023-08-23-Claude%202%20on%20Amazon%20Bedrock.md)
 - `EP45` · 2023-09-28 · [Claude登陆亚马逊云科技：企业级AI落地的一次关键开局](content/claude/blog/scripts/2023-09-28-Claude%20on%20Amazon%20Bedrock%20now%20available%20to%20every%20AWS%20customer.md) · [英文原文](content/claude/blog/articles/2023-09-28-Claude%20on%20Amazon%20Bedrock%20now%20available%20to%20every%20AWS%20customer.md)
@@ -517,6 +519,12 @@
 - `EP639` · 2026-11-16 · [当九成代码由 AI 写就：Claude Code 团队的验证方法论](content/claude/blog/scripts/2026-11-16-How%20the%20Claude%20Code%20team%20thinks%20about%20verification.md) · [英文原文](content/claude/blog/articles/2026-11-16-How%20the%20Claude%20Code%20team%20thinks%20about%20verification.md)
 - `EP637` · 2026-11-17 · [Claude 平台推出关联计费：第三方 agent 再也不用碰你的 API key](content/claude/blog/scripts/2026-11-17-Linked%20billing%20on%20the%20Claude%20Platform.md) · [英文原文](content/claude/blog/articles/2026-11-17-Linked%20billing%20on%20the%20Claude%20Platform.md)
 - `EP638` · 2026-11-17 · [用混沌循环扛住发布：二十亿请求只错六十次的工程方法](content/claude/blog/scripts/2026-11-17-Using%20a%20-%20chaos%20loop%20-%20to%20harden%20the%20Claude%20Docs%20launch%20-%2060%20server%20errors%20across%20billions%20of%20requests.md) · [英文原文](content/claude/blog/articles/2026-11-17-Using%20a%20-%20chaos%20loop%20-%20to%20harden%20the%20Claude%20Docs%20launch%20-%2060%20server%20errors%20across%20billions%20of%20requests.md)
+- `EP645` · 2026-11-23 · [当数据属于客户，企业怎样放心用上前沿人工智能](content/claude/blog/scripts/2026-11-23-KPMG%27s%20Todd%20Lohr%20on%20AI%20when%20your%20data%20is%20also%20your%20clients%27%20data.md) · [英文原文](content/claude/blog/articles/2026-11-23-KPMG%27s%20Todd%20Lohr%20on%20AI%20when%20your%20data%20is%20also%20your%20clients%27%20data.md)
+- `EP646` · 2026-11-23 · [企业用前沿模型，怎样兼顾零留存与安全监测](content/claude/blog/scripts/2026-11-23-Zero%20data%20retention%20with%20Enterprise%20Frontier%20Safeguards%20is%20now%20in%20beta.md) · [英文原文](content/claude/blog/articles/2026-11-23-Zero%20data%20retention%20with%20Enterprise%20Frontier%20Safeguards%20is%20now%20in%20beta.md)
+- `EP647` · 2026-11-23 · [让编程智能体跑得快，也把风险关在边界里](content/claude/blog/scripts/2026-11-23-The%20enterprise%20guide%20to%20securing%20coding%20agents.md) · [英文原文](content/claude/blog/articles/2026-11-23-The%20enterprise%20guide%20to%20securing%20coding%20agents.md)
+- `EP648` · 2026-11-23 · [代码写完之后，Claude 如何把关交付](content/claude/blog/scripts/2026-11-23-Introducing%20Claude%20Ship.md) · [英文原文](content/claude/blog/articles/2026-11-23-Introducing%20Claude%20Ship.md)
+- `EP643` · 2026-11-24 · [从对话产物到桌面工具，拆解克劳德的安装与权限](content/claude/blog/scripts/2026-11-24-Turn%20artifacts%20into%20Mac%20and%20Windows%20apps.md) · [英文原文](content/claude/blog/articles/2026-11-24-Turn%20artifacts%20into%20Mac%20and%20Windows%20apps.md)
+- `EP644` · 2026-11-24 · [让模型不只会调工具：技能、后台任务与人工确认](content/claude/blog/scripts/2026-11-24-MCP%20servers%20can%20now%20ship%20skills%2C%20run%20tasks%2C%20and%20more%20with%20Claude.md) · [英文原文](content/claude/blog/articles/2026-11-24-MCP%20servers%20can%20now%20ship%20skills%2C%20run%20tasks%2C%20and%20more%20with%20Claude.md)
 
 ## 📰 News 周报（134）
 
