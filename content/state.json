@@ -1,5 +1,5 @@
 {
-  "next_episode": 649,
+  "next_episode": 662,
   "articles": {
     "https://www.anthropic.com/engineering/building-effective-agents": {
       "stages": {
@@ -10181,9 +10181,207 @@
       "voice": "zh-CN-YunyangNeural",
       "duration_sec": 1437.9,
       "episode": 648
+    },
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-04-Measuring model capabilities for pacing the frontier",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "published": "2026-12-04",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1419.1,
+      "episode": 649
+    },
+    "https://www.anthropic.com/research/2026-midterms": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-03-Looking back on the 2026 midterms",
+      "title": "Looking back on the 2026 midterms",
+      "published": "2026-12-03",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1389.3,
+      "episode": 650
+    },
+    "https://www.anthropic.com/research/honeytokens": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-03-Containing AI agents with honeytokens",
+      "title": "Containing AI agents with honeytokens",
+      "published": "2026-12-03",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1396.6,
+      "episode": 651
+    },
+    "https://www.anthropic.com/research/wellbeing-ai-use": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-02-Wellbeing and AI use - a study of 2,000 Claude users",
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "published": "2026-12-02",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1362.7,
+      "episode": 652
+    },
+    "https://www.anthropic.com/research/finding-logic-bugs": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-02-Finding logic bugs without general-purpose bug oracles",
+      "title": "Finding logic bugs without general-purpose bug oracles",
+      "published": "2026-12-02",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1408.9,
+      "episode": 653
+    },
+    "https://www.anthropic.com/research/server-firmware-vulnerability": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-11-30-Finding and fixing an 18-year-old vulnerability in server firmware",
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "published": "2026-11-30",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1433.2,
+      "episode": 654
+    },
+    "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-03-Understanding the business value of Claude Code",
+      "title": "Understanding the business value of Claude Code",
+      "published": "2026-12-03",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1339.1,
+      "episode": 655
+    },
+    "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-02-New ways to build with Claude on AWS",
+      "title": "New ways to build with Claude on AWS",
+      "published": "2026-12-02",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1423.4,
+      "episode": 656
+    },
+    "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-02-Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "published": "2026-12-02",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1459.9,
+      "episode": 657
+    },
+    "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-02-Run Claude on premises via AWS AI Factories",
+      "title": "Run Claude on premises via AWS AI Factories",
+      "published": "2026-12-02",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1363.5,
+      "episode": 658
+    },
+    "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-11-30-Claude projects are now in beta on Team and Enterprise plans",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "published": "2026-11-30",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1393.5,
+      "episode": 659
+    },
+    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-11-30-Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "published": "2026-11-30",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1394.9,
+      "episode": 660
+    },
+    "https://www.anthropic.com/news/joint-statement-cryptography": {
+      "stages": {
+        "fetched": true
+      },
+      "source": "news",
+      "slug": "2026-12-05-Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "published": "2026-12-05"
+    },
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+      "stages": {
+        "fetched": true
+      },
+      "source": "news",
+      "slug": "2026-12-02-Joint statement on transition to post-quantum cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "published": "2026-12-02"
     }
   },
-  "voice_rotation": 556,
+  "voice_rotation": 569,
   "digests": {
     "2026-06-07": {
       "slug": "2026-06-07-Anthropic一周快讯",
@@ -11677,6 +11875,18 @@
       "voice": "zh-CN-YunyangNeural",
       "duration_sec": 220.2,
       "episode": 640,
+      "item_count": 2
+    },
+    "2026-11-29": {
+      "slug": "2026-11-29-Anthropic一周快讯",
+      "stages": {
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 225.8,
+      "episode": 661,
       "item_count": 2
     }
   }
