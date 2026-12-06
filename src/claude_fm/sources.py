@@ -38,6 +38,8 @@ def _get_with_retries(client: httpx.Client, url: str, attempts: int = 3) -> http
             resp.raise_for_status()
             return resp
         except httpx.HTTPError as exc:
+            if isinstance(exc, httpx.HTTPStatusError) and exc.response.status_code == 404:
+                raise
             last_err = exc
             if attempt == attempts - 1:
                 break
@@ -99,7 +101,12 @@ def discover_blog_listing(max_pages: int = 40) -> list[ArticleRef]:
         if "/resources/articles" in str(first.url):
             # 新列表的 page 参数累积加载文章；直到没有新增链接。
             for page in range(2, max_pages + 1):
-                resp = _get_with_retries(client, f"{base}?page={page}")
+                try:
+                    resp = _get_with_retries(client, f"{base}?page={page}")
+                except httpx.HTTPStatusError as exc:
+                    if exc.response.status_code == 404:
+                        break  # 官网在超出末页时返回 404。
+                    raise
                 refs = _parse_blog_page(resp.text)
                 new = [a for a in refs if a.url not in seen]
                 if not new:

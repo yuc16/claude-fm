@@ -29,6 +29,36 @@ EXTERNAL = {
 
 
 class BlogDiscoveryTests(unittest.TestCase):
+    def test_not_found_is_not_retried(self):
+        with httpx.Client(transport=httpx.MockTransport(
+            lambda request: httpx.Response(404)
+        )) as client, patch.object(sources.time, "sleep") as sleep:
+            with self.assertRaises(httpx.HTTPStatusError):
+                sources._get_with_retries(client, "https://claude.com/missing")
+            sleep.assert_not_called()
+
+    @patch.object(sources, "_get_with_retries")
+    @patch.object(sources, "_client")
+    def test_pagination_not_found_preserves_discovered_articles(self, client, get):
+        base = "https://claude.com/resources/articles"
+        response = httpx.Response(404, request=httpx.Request("GET", base + "?page=2"))
+        error = httpx.HTTPStatusError("Not found", request=response.request, response=response)
+        get.side_effect = [
+            httpx.Response(200, text=resource_html(ARTICLE), request=httpx.Request("GET", base)),
+            error,
+        ]
+        self.assertEqual(len(sources.discover_blog_listing()), 1)
+
+    @patch.object(sources, "_get_with_retries")
+    @patch.object(sources, "_client")
+    def test_first_page_not_found_is_failure(self, client, get):
+        request = httpx.Request("GET", "https://claude.com/resources/articles")
+        get.side_effect = httpx.HTTPStatusError(
+            "Not found", request=request, response=httpx.Response(404, request=request)
+        )
+        with self.assertRaises(httpx.HTTPStatusError):
+            sources.discover_blog_listing()
+
     def test_split_cards_keep_dates_external_urls_and_deduplicate(self):
         refs = sources._parse_blog_page(resource_html(ARTICLE, EXTERNAL, ARTICLE))
         self.assertEqual(len(refs), 2)
