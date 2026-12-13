@@ -1,5 +1,5 @@
 {
-  "next_episode": 662,
+  "next_episode": 678,
   "articles": {
     "https://www.anthropic.com/engineering/building-effective-agents": {
       "stages": {
@@ -10379,9 +10379,243 @@
       "slug": "2026-12-02-Joint statement on transition to post-quantum cryptography",
       "title": "Joint statement on transition to post-quantum cryptography",
       "published": "2026-12-02"
+    },
+    "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-10-Understanding the acceleration in AI capabilities",
+      "title": "Understanding the acceleration in AI capabilities",
+      "published": "2026-12-10",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1404.5,
+      "episode": 662
+    },
+    "https://www.anthropic.com/research/multi-agent-governance": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-09-The political economy of multi-agent governance",
+      "title": "The political economy of multi-agent governance",
+      "published": "2026-12-09",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1443.3,
+      "episode": 663
+    },
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-08-Using Claude to find a new dwarf planet candidate in public telescope data",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "published": "2026-12-08",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1422.0,
+      "episode": 664
+    },
+    "https://www.anthropic.com/research/social-science-rct": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-07-Can coding agents accelerate social science -",
+      "title": "Can coding agents accelerate social science?",
+      "published": "2026-12-07",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1454.6,
+      "episode": 665
+    },
+    "https://claude.com/resources/articles/explore-artifacts": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-09-Find and build on artifacts your coworkers share",
+      "title": "Find and build on artifacts your coworkers share",
+      "published": "2026-12-09",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1389.4,
+      "episode": 666
+    },
+    "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-11-Giving defenders the advantage in the AI transition",
+      "title": "Giving defenders the advantage in the AI transition",
+      "published": "2026-12-11",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1423.7,
+      "episode": 667
+    },
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-10-Work has a new rhythm with Claude Duet",
+      "title": "Work has a new rhythm with Claude Duet",
+      "published": "2026-12-10",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1390.3,
+      "episode": 668
+    },
+    "https://claude.com/resources/articles/async-tools": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-09-Keep agents working while they wait for tools",
+      "title": "Keep agents working while they wait for tools",
+      "published": "2026-12-09",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1395.5,
+      "episode": 669
+    },
+    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-09-Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "published": "2026-12-09",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1382.9,
+      "episode": 670
+    },
+    "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-08-Claude Tag is now generally available in Slack",
+      "title": "Claude Tag is now generally available in Slack",
+      "published": "2026-12-08",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1419.6,
+      "episode": 671
+    },
+    "https://claude.com/resources/articles/workload-authorization-grant": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-08-Workload Authorization Grant - an open standard for secure agent access",
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "published": "2026-12-08",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1448.6,
+      "episode": 672
+    },
+    "https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-08-Bringing QuickBooks Financial Platform into Claude",
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "published": "2026-12-08",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1419.2,
+      "episode": 673
+    },
+    "https://claude.dev/blog/our-prs-doubled-every-45-days/": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-08-Our PRs doubled every 45 days. Here's how code review kept up",
+      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "published": "2026-12-08",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1434.6,
+      "episode": 674
+    },
+    "https://claude.dev/blog/unhobbling-agent-harnesses/": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-08-Unhobbling agent harnesses",
+      "title": "Unhobbling agent harnesses",
+      "published": "2026-12-08",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1438.8,
+      "episode": 675
+    },
+    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-07-How Anthropic's engineers turn ideas into AI agents",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "published": "2026-12-07",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1413.9,
+      "episode": 676
+    },
+    "https://www.anthropic.com/news/risk-report-updates": {
+      "stages": {
+        "fetched": true
+      },
+      "source": "news",
+      "slug": "2026-12-10-Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "published": "2026-12-10"
     }
   },
-  "voice_rotation": 569,
+  "voice_rotation": 585,
   "digests": {
     "2026-06-07": {
       "slug": "2026-06-07-Anthropic一周快讯",
@@ -11888,6 +12122,18 @@
       "duration_sec": 225.8,
       "episode": 661,
       "item_count": 2
+    },
+    "2026-12-06": {
+      "slug": "2026-12-06-Anthropic一周快讯",
+      "stages": {
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 151.3,
+      "episode": 677,
+      "item_count": 1
     }
   }
 }
