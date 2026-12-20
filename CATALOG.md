@@ -1,6 +1,6 @@
 # Claude FM 全集目录
 
-共 **677 集**，按来源分组、组内按发表时间排列。点击**标题**读中文解读，点击**英文原文**读原帖。
+共 **699 集**，按来源分组、组内按发表时间排列。点击**标题**读中文解读，点击**英文原文**读原帖。
 想按时间线收听，请到 [小宇宙](https://www.xiaoyuzhoufm.com/podcast/6a37f2bcdd580cf9cf4bf121)。
 
 ## 🛠️ Engineering（26）
@@ -32,7 +32,7 @@
 - `EP420` · 2026-05-28 · [Claude Code 高效使用指南：从上下文管理到自动化编程工作流的完整实践](content/anthropic/engineering/scripts/2026-05-28-Best%20practices%20for%20Claude%20Code%20-%20Claude%20Code%20Docs.md) · [英文原文](content/anthropic/engineering/articles/2026-05-28-Best%20practices%20for%20Claude%20Code%20-%20Claude%20Code%20Docs.md)
 - `EP571` · 2026-10-13 · [当智能体撑爆代码仓库，版本控制该如何重建](content/anthropic/engineering/scripts/2026-10-13-Redesigning%20source%20control%20at%20Anthropic.md) · [英文原文](content/anthropic/engineering/articles/2026-10-13-Redesigning%20source%20control%20at%20Anthropic.md)
 
-## 🔬 Research（199）
+## 🔬 Research（202）
 
 - `EP2` · 2021-12-01 · [对齐实验室：Anthropic 如何用一个通用助手，奠定 Claude 的价值观基础](content/anthropic/research/scripts/2021-12-01-A%20General%20Language%20Assistant%20as%20a%20Laboratory%20for%20Alignment.md) · [英文原文](content/anthropic/research/articles/2021-12-01-A%20General%20Language%20Assistant%20as%20a%20Laboratory%20for%20Alignment.md)
 - `EP3` · 2021-12-22 · [从黑盒到电路图：Anthropic 如何用数学框架读懂 Transformer 的内部算法](content/anthropic/research/scripts/2021-12-22-A%20Mathematical%20Framework%20for%20Transformer%20Circuits.md) · [英文原文](content/anthropic/research/articles/2021-12-22-A%20Mathematical%20Framework%20for%20Transformer%20Circuits.md)
@@ -233,8 +233,11 @@
 - `EP664` · 2026-12-08 · [让人工智能翻找望远镜档案，发现矮行星候选体](content/anthropic/research/scripts/2026-12-08-Using%20Claude%20to%20find%20a%20new%20dwarf%20planet%20candidate%20in%20public%20telescope%20data.md) · [英文原文](content/anthropic/research/articles/2026-12-08-Using%20Claude%20to%20find%20a%20new%20dwarf%20planet%20candidate%20in%20public%20telescope%20data.md)
 - `EP663` · 2026-12-09 · [多智能体为何集体失灵：从共享资源到规则治理](content/anthropic/research/scripts/2026-12-09-The%20political%20economy%20of%20multi-agent%20governance.md) · [英文原文](content/anthropic/research/articles/2026-12-09-The%20political%20economy%20of%20multi-agent%20governance.md)
 - `EP662` · 2026-12-10 · [人工智能加速的反馈回路与两年后的能力边界](content/anthropic/research/scripts/2026-12-10-Understanding%20the%20acceleration%20in%20AI%20capabilities.md) · [英文原文](content/anthropic/research/articles/2026-12-10-Understanding%20the%20acceleration%20in%20AI%20capabilities.md)
+- `EP679` · 2026-12-15 · [效率上涨之后：人工智能如何悄悄重塑工作](content/anthropic/research/scripts/2026-12-15-Anthropic%20Economic%20Index%20report%20-%20Undercurrents.md) · [英文原文](content/anthropic/research/articles/2026-12-15-Anthropic%20Economic%20Index%20report%20-%20Undercurrents.md)
+- `EP680` · 2026-12-15 · [从聊天到工作流，看懂人工智能经济指数新基线](content/anthropic/research/scripts/2026-12-15-Anthropic%20Economic%20Index%20data%20release%20-%20December%202026.md) · [英文原文](content/anthropic/research/articles/2026-12-15-Anthropic%20Economic%20Index%20data%20release%20-%20December%202026.md)
+- `EP678` · 2026-12-17 · [让模型回答带上证明：闪证的新能力与落地边界](content/anthropic/research/scripts/2026-12-17-Progress%20on%20FlashProve%20-%20New%20features%20and%20improved%20efficiency.md) · [英文原文](content/anthropic/research/articles/2026-12-17-Progress%20on%20FlashProve%20-%20New%20features%20and%20improved%20efficiency.md)
 
-## 📝 Blog（316）
+## 📝 Blog（334）
 
 - `EP40` · 2023-08-23 · [Claude二登陆亚马逊云科技Bedrock，企业级AI落地启示](content/claude/blog/scripts/2023-08-23-Claude%202%20on%20Amazon%20Bedrock.md) · [英文原文](content/claude/blog/articles/2023-08-23-Claude%202%20on%20Amazon%20Bedrock.md)
 - `EP45` · 2023-09-28 · [Claude登陆亚马逊云科技：企业级AI落地的一次关键开局](content/claude/blog/scripts/2023-09-28-Claude%20on%20Amazon%20Bedrock%20now%20available%20to%20every%20AWS%20customer.md) · [英文原文](content/claude/blog/articles/2023-09-28-Claude%20on%20Amazon%20Bedrock%20now%20available%20to%20every%20AWS%20customer.md)
@@ -552,8 +555,26 @@
 - `EP670` · 2026-12-09 · [让企业敏感标签成为边界：解读克劳德安全治理更新](content/claude/blog/scripts/2026-12-09-Claude%20Enterprise%20supports%20Microsoft%20Purview%20sensitivity%20labels%20%28MIP%29.md) · [英文原文](content/claude/blog/articles/2026-12-09-Claude%20Enterprise%20supports%20Microsoft%20Purview%20sensitivity%20labels%20%28MIP%29.md)
 - `EP668` · 2026-12-10 · [Claude Duet 如何把主动代理变成工作搭档](content/claude/blog/scripts/2026-12-10-Work%20has%20a%20new%20rhythm%20with%20Claude%20Duet.md) · [英文原文](content/claude/blog/articles/2026-12-10-Work%20has%20a%20new%20rhythm%20with%20Claude%20Duet.md)
 - `EP667` · 2026-12-11 · [人工智能攻防竞速，防守方如何抢回安全优势](content/claude/blog/scripts/2026-12-11-Giving%20defenders%20the%20advantage%20in%20the%20AI%20transition.md) · [英文原文](content/claude/blog/articles/2026-12-11-Giving%20defenders%20the%20advantage%20in%20the%20AI%20transition.md)
+- `EP683` · 2026-12-14 · [Claude 转售计划：企业采用人工智能的最后一公里](content/claude/blog/scripts/2026-12-14-Introducing%20the%20reseller%20program%20for%20the%20Claude%20Partner%20Network.md) · [英文原文](content/claude/blog/articles/2026-12-14-Introducing%20the%20reseller%20program%20for%20the%20Claude%20Partner%20Network.md)
+- `EP684` · 2026-12-14 · [让 Claude 把你的手机桌面变成个人工作台](content/claude/blog/scripts/2026-12-14-Make%20your%20own%20phone%20widgets%20with%20Claude.md) · [英文原文](content/claude/blog/articles/2026-12-14-Make%20your%20own%20phone%20widgets%20with%20Claude.md)
+- `EP697` · 2026-12-14 · [Claude 企业模型路由：把智能预算花在对的任务上](content/claude/blog/scripts/2026-12-14-Introducing%20a%20model%20router%20for%20Claude%20Enterprise.md) · [英文原文](content/claude/blog/articles/2026-12-14-Introducing%20a%20model%20router%20for%20Claude%20Enterprise.md)
+- `EP698` · 2026-12-14 · [别让智能体卡在上线前：企业基础设施实战指南](content/claude/blog/scripts/2026-12-14-Don%27t%20let%20infrastructure%20slow%20down%20your%20agent%20build.md) · [英文原文](content/claude/blog/articles/2026-12-14-Don%27t%20let%20infrastructure%20slow%20down%20your%20agent%20build.md)
+- `EP695` · 2026-12-15 · [当科研走进日常对话：Claude Science 的整合与迁移](content/claude/blog/scripts/2026-12-15-Making%20Claude%20Science%20easier%20to%20use%20and%20share.md) · [英文原文](content/claude/blog/articles/2026-12-15-Making%20Claude%20Science%20easier%20to%20use%20and%20share.md)
+- `EP696` · 2026-12-15 · [当客户资料走进对话：拆解 Claude 的销售工作流](content/claude/blog/scripts/2026-12-15-Bringing%20Salesforce%20into%20Claude.md) · [英文原文](content/claude/blog/articles/2026-12-15-Bringing%20Salesforce%20into%20Claude.md)
+- `EP691` · 2026-12-16 · [从一次性页面到长期工具，Claude 团队如何管理产物](content/claude/blog/scripts/2026-12-16-How%20the%20Claude%20Code%20team%20uses%20Artifacts.md) · [英文原文](content/claude/blog/articles/2026-12-16-How%20the%20Claude%20Code%20team%20uses%20Artifacts.md)
+- `EP692` · 2026-12-16 · [重新理解 Claude Code：让长任务可靠交付的工程底座](content/claude/blog/scripts/2026-12-16-Rethinking%20Claude%20Code%20best%20practices.md) · [英文原文](content/claude/blog/articles/2026-12-16-Rethinking%20Claude%20Code%20best%20practices.md)
+- `EP693` · 2026-12-16 · [用 Claude 账号连接插件，打通用户注册最后一公里](content/claude/blog/scripts/2026-12-16-Let%20users%20sign%20up%20and%20connect%20to%20your%20plugin%20with%20their%20Claude%20account.md) · [英文原文](content/claude/blog/articles/2026-12-16-Let%20users%20sign%20up%20and%20connect%20to%20your%20plugin%20with%20their%20Claude%20account.md)
+- `EP694` · 2026-12-16 · [当 Claude 走进办公现场，企业真正需要哪些能力](content/claude/blog/scripts/2026-12-16-Advancing%20Claude%20for%20Microsoft%20365.md) · [英文原文](content/claude/blog/articles/2026-12-16-Advancing%20Claude%20for%20Microsoft%20365.md)
+- `EP682` · 2026-12-17 · [从语音输入到跨应用协作，解读 Claude 语音新入口](content/claude/blog/scripts/2026-12-17-Talk%20instead%20of%20type%20with%20Claude%20in%20more%20apps%20and%20languages.md) · [英文原文](content/claude/blog/articles/2026-12-17-Talk%20instead%20of%20type%20with%20Claude%20in%20more%20apps%20and%20languages.md)
+- `EP687` · 2026-12-17 · [新模型上线怎么选：六支团队的真实业务评测方法](content/claude/blog/scripts/2026-12-17-How%20to%20evaluate%20new%20models%20-%20four%20best%20practices%20from%20six%20teams.md) · [英文原文](content/claude/blog/articles/2026-12-17-How%20to%20evaluate%20new%20models%20-%20four%20best%20practices%20from%20six%20teams.md)
+- `EP688` · 2026-12-17 · [零数据保留如何走向企业客户，拆解安全与控制权](content/claude/blog/scripts/2026-12-17-Offer%20zero%20data%20retention%20with%20Enterprise%20Frontier%20Safeguards%20to%20your%20eligible%20customers.md) · [英文原文](content/claude/blog/articles/2026-12-17-Offer%20zero%20data%20retention%20with%20Enterprise%20Frontier%20Safeguards%20to%20your%20eligible%20customers.md)
+- `EP689` · 2026-12-17 · [从写代码到查故障，解读电信巨头的克劳德实践](content/claude/blog/scripts/2026-12-17-How%20T-Mobile%20uses%20Claude%20to%20reimagine%20the%20customer%20experience.md) · [英文原文](content/claude/blog/articles/2026-12-17-How%20T-Mobile%20uses%20Claude%20to%20reimagine%20the%20customer%20experience.md)
+- `EP690` · 2026-12-17 · [从代码提速到交付提速，如何启动人工智能原生研发](content/claude/blog/scripts/2026-12-17-The%20path%20to%20an%20AI-native%20SDLC%20-%20where%20and%20how%20to%20start.md) · [英文原文](content/claude/blog/articles/2026-12-17-The%20path%20to%20an%20AI-native%20SDLC%20-%20where%20and%20how%20to%20start.md)
+- `EP681` · 2026-12-18 · [安全团队现在就该启动的七项长期防御工程](content/claude/blog/scripts/2026-12-18-Seven%20security%20projects%20for%20defenders%20to%20start%20now.md) · [英文原文](content/claude/blog/articles/2026-12-18-Seven%20security%20projects%20for%20defenders%20to%20start%20now.md)
+- `EP685` · 2026-12-18 · [安全不能只靠承诺：企业人工智能的架构信任关](content/claude/blog/scripts/2026-12-18-Salesforce%E2%80%99s%20Meir%20Amiel%20on%20why%20safeguards%20belong%20in%20architecture.md) · [英文原文](content/claude/blog/articles/2026-12-18-Salesforce%E2%80%99s%20Meir%20Amiel%20on%20why%20safeguards%20belong%20in%20architecture.md)
+- `EP686` · 2026-12-18 · [摩根士丹利用Claude追查账务差异，重塑基金运营](content/claude/blog/scripts/2026-12-18-Morgan%20Stanley%20works%20with%20Claude%20to%20investigate%20financial%20differences%20and%20help%20fund%20administration.md) · [英文原文](content/claude/blog/articles/2026-12-18-Morgan%20Stanley%20works%20with%20Claude%20to%20investigate%20financial%20differences%20and%20help%20fund%20administration.md)
 
-## 📰 News 周报（136）
+## 📰 News 周报（137）
 
 - `EP1` · 2021-05-23 · [Anthropic 一周快讯 · 2021年5月23日–2021年5月29日 · 公司刚成立不久就拿到一点二四亿美元 A 轮融资](content/anthropic/news/scripts/2021-05-23-Anthropic%E4%B8%80%E5%91%A8%E5%BF%AB%E8%AE%AF.md)
 - `EP7` · 2022-04-24 · [Anthropic 一周快讯 · 2022年4月24日–2022年4月30日 · 五点八亿美元 B 轮融资落地](content/anthropic/news/scripts/2022-04-24-Anthropic%E4%B8%80%E5%91%A8%E5%BF%AB%E8%AE%AF.md)
@@ -691,3 +712,4 @@
 - `EP640` · 2026-11-15 · [Anthropic 一周快讯 · 2026年11月15日–2026年11月21日：Anthropic 登陆纳斯达克，募资约九百三十五亿美元](content/anthropic/news/scripts/2026-11-15-Anthropic%E4%B8%80%E5%91%A8%E5%BF%AB%E8%AE%AF.md)
 - `EP661` · 2026-11-29 · [Anthropic 一周快讯 · 2026年11月29日–2026年12月5日：密码学弱点披露，后量子迁移提速](content/anthropic/news/scripts/2026-11-29-Anthropic%E4%B8%80%E5%91%A8%E5%BF%AB%E8%AE%AF.md)
 - `EP677` · 2026-12-06 · [Anthropic 一周快讯 · 2026年12月6日–2026年12月12日：内部模型更强，风险评估信心面临考验](content/anthropic/news/scripts/2026-12-06-Anthropic%E4%B8%80%E5%91%A8%E5%BF%AB%E8%AE%AF.md)
+- `EP699` · 2026-12-13 · [Anthropic 一周快讯 · 2026年12月13日–2026年12月19日：收紧大模型研发用途，推进独立评估与硬件标准](content/anthropic/news/scripts/2026-12-13-Anthropic%E4%B8%80%E5%91%A8%E5%BF%AB%E8%AE%AF.md)

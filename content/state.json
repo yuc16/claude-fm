@@ -1,5 +1,5 @@
 {
-  "next_episode": 678,
+  "next_episode": 700,
   "articles": {
     "https://www.anthropic.com/engineering/building-effective-agents": {
       "stages": {
@@ -10613,9 +10613,360 @@
       "slug": "2026-12-10-Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "published": "2026-12-10"
+    },
+    "https://www.anthropic.com/research/progress-on-flashprove": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-17-Progress on FlashProve - New features and improved efficiency",
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "published": "2026-12-17",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1442.4,
+      "episode": 678
+    },
+    "https://www.anthropic.com/research/economic-index-december-2026-report": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-15-Anthropic Economic Index report - Undercurrents",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "published": "2026-12-15",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1475.5,
+      "episode": 679
+    },
+    "https://www.anthropic.com/research/economic-index-data-release-december-2026": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "research",
+      "slug": "2026-12-15-Anthropic Economic Index data release - December 2026",
+      "title": "Anthropic Economic Index data release: December 2026",
+      "published": "2026-12-15",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1446.4,
+      "episode": 680
+    },
+    "https://claude.com/resources/articles/seven-security-projects-defenders-start-now": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-18-Seven security projects for defenders to start now",
+      "title": "Seven security projects for defenders to start now",
+      "published": "2026-12-18",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1443.7,
+      "episode": 681
+    },
+    "https://claude.com/resources/articles/talk-instead-of-type": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-17-Talk instead of type with Claude in more apps and languages",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "published": "2026-12-17",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1410.9,
+      "episode": 682
+    },
+    "https://claude.com/resources/articles/introducing-reseller-program": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-14-Introducing the reseller program for the Claude Partner Network",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "published": "2026-12-14",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1459.8,
+      "episode": 683
+    },
+    "https://claude.com/resources/articles/make-widgets": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-14-Make your own phone widgets with Claude",
+      "title": "Make your own phone widgets with Claude",
+      "published": "2026-12-14",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1393.6,
+      "episode": 684
+    },
+    "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-18-Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "published": "2026-12-18",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1420.8,
+      "episode": 685
+    },
+    "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-18-Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "published": "2026-12-18",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1348.5,
+      "episode": 686
+    },
+    "https://claude.com/resources/articles/how-teams-evaluate-new-models": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-17-How to evaluate new models - four best practices from six teams",
+      "title": "How to evaluate new models: four best practices from six teams",
+      "published": "2026-12-17",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1379.0,
+      "episode": 687
+    },
+    "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-17-Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "published": "2026-12-17",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1415.4,
+      "episode": 688
+    },
+    "https://claude.com/resources/articles/how-t-mobile-uses-claude": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-17-How T-Mobile uses Claude to reimagine the customer experience",
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "published": "2026-12-17",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1444.1,
+      "episode": 689
+    },
+    "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-17-The path to an AI-native SDLC - where and how to start",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "published": "2026-12-17",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1487.6,
+      "episode": 690
+    },
+    "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-16-How the Claude Code team uses Artifacts",
+      "title": "How the Claude Code team uses Artifacts",
+      "published": "2026-12-16",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1439.9,
+      "episode": 691
+    },
+    "https://claude.dev/blog/rethinking-claude-code-best-practices/": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-16-Rethinking Claude Code best practices",
+      "title": "Rethinking Claude Code best practices",
+      "published": "2026-12-16",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1434.9,
+      "episode": 692
+    },
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-16-Let users sign up and connect to your plugin with their Claude account",
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "published": "2026-12-16",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1493.9,
+      "episode": 693
+    },
+    "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-16-Advancing Claude for Microsoft 365",
+      "title": "Advancing Claude for Microsoft 365",
+      "published": "2026-12-16",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1423.6,
+      "episode": 694
+    },
+    "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-15-Making Claude Science easier to use and share",
+      "title": "Making Claude Science easier to use and share",
+      "published": "2026-12-15",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1440.3,
+      "episode": 695
+    },
+    "https://claude.com/resources/articles/salesforce-in-claude": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-15-Bringing Salesforce into Claude",
+      "title": "Bringing Salesforce into Claude",
+      "published": "2026-12-15",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1387.4,
+      "episode": 696
+    },
+    "https://claude.com/resources/articles/auto-model-router": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-14-Introducing a model router for Claude Enterprise",
+      "title": "Introducing a model router for Claude Enterprise",
+      "published": "2026-12-14",
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 1416.6,
+      "episode": 697
+    },
+    "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build": {
+      "stages": {
+        "fetched": true,
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "source": "blog",
+      "slug": "2026-12-14-Don't let infrastructure slow down your agent build",
+      "title": "Don't let infrastructure slow down your agent build",
+      "published": "2026-12-14",
+      "voice": "zh-CN-YunyangNeural",
+      "duration_sec": 1357.1,
+      "episode": 698
+    },
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "stages": {
+        "fetched": true
+      },
+      "source": "news",
+      "slug": "2026-12-18-Expanding our safeguards on AI research",
+      "title": "Expanding our safeguards on AI research",
+      "published": "2026-12-18"
+    },
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+      "stages": {
+        "fetched": true
+      },
+      "source": "news",
+      "slug": "2026-12-15-Disrupting a deceptive recruitment operation",
+      "title": "Disrupting a deceptive recruitment operation",
+      "published": "2026-12-15"
+    },
+    "https://www.anthropic.com/news/model-hardware-standard-arm": {
+      "stages": {
+        "fetched": true
+      },
+      "source": "news",
+      "slug": "2026-12-16-Advancing the Model Hardware Standard with Arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "published": "2026-12-16"
+    },
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+      "stages": {
+        "fetched": true
+      },
+      "source": "news",
+      "slug": "2026-12-15-Policy principles for embedding independent evaluators in frontier AI companies",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "published": "2026-12-15"
     }
   },
-  "voice_rotation": 585,
+  "voice_rotation": 607,
   "digests": {
     "2026-06-07": {
       "slug": "2026-06-07-Anthropic一周快讯",
@@ -12134,6 +12485,18 @@
       "duration_sec": 151.3,
       "episode": 677,
       "item_count": 1
+    },
+    "2026-12-13": {
+      "slug": "2026-12-13-Anthropic一周快讯",
+      "stages": {
+        "interpreted": true,
+        "synthesized": true,
+        "packaged": true
+      },
+      "voice": "zh-CN-YunxiNeural",
+      "duration_sec": 428.6,
+      "episode": 699,
+      "item_count": 4
     }
   }
 }
